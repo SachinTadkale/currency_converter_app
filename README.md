@@ -1,16 +1,23 @@
-# currency_converter
+# Currency Converter App
 
-A new Flutter project.
+A simple Flutter project that allows users to convert currencies in real-time.
 
-## Getting Started
+---
 
-This project is a starting point for a Flutter application.
+## 📌 Prerequisites
+- Install [Flutter SDK](https://docs.flutter.dev/get-started/install)
+- Install [Dart SDK](https://dart.dev/get-dart) (comes with Flutter)
+- Setup Android Studio or VS Code with Flutter & Dart plugins
+- An emulator (Android/iOS) or a physical device connected
 
-A few resources to get you started if this is your first Flutter project:
+---
 
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## ▶️ How to Run
+# 1. Clone this repository:
+- git clone https://github.com/SachinTadkale/currency_converter_app.git
+# 2. Navigate to the project folder:
+- cd currency_converter_app
+# 3. Get all dependencies:
+- flutter pub get
+# 4. Run the app:
+- flutter run
